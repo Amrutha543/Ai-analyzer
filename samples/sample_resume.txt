@@ -1,0 +1,32 @@
+Jordan Lee
+jordan.lee@email.com | (555) 123-4567 | linkedin.com/in/jordanlee | github.com/jordanlee
+
+Summary
+Backend-focused software engineer with 4 years of experience building scalable web
+services and APIs. Passionate about clean architecture and mentoring junior engineers.
+
+Experience
+Software Engineer, NimbusTech — 2022 to Present
+- Built a microservices-based order pipeline using Python, Django, and PostgreSQL
+- Reduced API latency by 35% by optimizing database queries and adding Redis caching
+- Led a team of 3 engineers to migrate legacy services to AWS, cutting infra cost by 20%
+- Implemented CI/CD pipelines with GitHub Actions, reducing deployment time by 50%
+
+Software Engineer, StartupCo — 2020 to 2022
+- Developed REST APIs in Flask serving over 1 million requests per day
+- Designed and shipped a React-based internal dashboard used by 50+ employees
+- Mentored 2 interns on git workflows and unit testing practices
+
+Education
+B.S. in Computer Science, State University — 2020
+
+Skills
+Python, Django, Flask, JavaScript, React, PostgreSQL, MongoDB, Docker, Kubernetes,
+AWS, Git, CI/CD, System Design, Agile, Communication, Leadership
+
+Projects
+Task Tracker API
+- Built a task management REST API with FastAPI and SQLite, deployed on Heroku
+
+Certifications
+AWS Certified Developer – Associate

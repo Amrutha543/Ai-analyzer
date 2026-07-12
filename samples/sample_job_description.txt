@@ -1,0 +1,17 @@
+We are hiring a Backend Software Engineer to join our platform team.
+
+Responsibilities:
+- Design and build scalable microservices using Python and Django or FastAPI
+- Own database schema design in PostgreSQL and optimize query performance
+- Deploy and manage services on AWS using Docker and Kubernetes
+- Set up and maintain CI/CD pipelines
+- Collaborate with frontend engineers working in React
+- Mentor junior engineers and participate in code reviews
+
+Requirements:
+- 3+ years of experience in backend development
+- Strong Python skills, experience with Django, Flask, or FastAPI
+- Experience with relational databases (PostgreSQL preferred)
+- Familiarity with AWS, Docker, and Kubernetes
+- Experience with CI/CD tools such as GitHub Actions or Jenkins
+- Excellent communication and leadership skills
